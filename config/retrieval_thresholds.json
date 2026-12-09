@@ -1,0 +1,17 @@
+{
+  "text": {
+    "threshold": 7.3044,
+    "top1_acc": 0.95,
+    "wrong_caught": 0.267
+  },
+  "image": {
+    "threshold": 0.7617,
+    "top1_acc": 0.933,
+    "wrong_caught": 0.5
+  },
+  "text+image": {
+    "threshold": 0.7315,
+    "top1_acc": 0.957,
+    "wrong_caught": 0.615
+  }
+}
