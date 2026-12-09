@@ -1,0 +1,9 @@
+faiss-cpu
+numpy
+openai>=1.0
+pandas>=2.0
+pillow>=10.0
+rank-bm25
+sentence-transformers
+torch
+transformers
